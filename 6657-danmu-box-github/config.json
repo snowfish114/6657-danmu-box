@@ -1,0 +1,29 @@
+{
+    "_comment": "6657弹幕模拟器配置文件",
+    "api": {
+        "base_url": "https://hguofichp.cn:10086",
+        "timeout": 15
+    },
+    "fetch": {
+        "mode": "hot",
+        "_mode_comment": "可选: hot(24H热门), random(随机), page(分页最新), search(关键词搜索)",
+        "interval_sec": 3.0,
+        "_interval_comment": "拉取间隔（秒），建议 2-5 秒",
+        "batch_size": 3,
+        "_batch_comment": "每批拉取条数",
+        "tags": "",
+        "_tags_comment": "标签过滤，留空为全部，如 '00,01' 表示喷玩机器+喷选手",
+        "search_keyword": "",
+        "_search_keyword_comment": "搜索关键词，仅 mode=search 生效"
+    },
+    "display": {
+        "danmu_speed": 3.0,
+        "_speed_comment": "弹幕移动速度（像素/帧），1.0-8.0",
+        "font_size": 18,
+        "_font_size_comment": "弹幕字体大小",
+        "max_tracks": 8,
+        "_tracks_comment": "最大轨道数（同时显示的弹幕行数）",
+        "color_mode": "warm",
+        "_color_mode_comment": "弹幕颜色方案: warm(暖色), cool(冷色), white(纯白)"
+    }
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6657 弹幕盒子 - 下载</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .download-box {
+            background: #f8f9fa;
+            border-left: 5px solid #3498db;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s;
+            margin: 10px 5px;
+        }
+        .btn:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background: #7f8c8d;
+        }
+        .btn-secondary:hover {
+            background: #636e72;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .feature {
+            background: #e8f4fc;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        code {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Consolas', monospace;
+        }
+        footer {
+            margin-top: 30px;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 6657 弹幕盒子</h1>
+        <p>一个在桌面上显示直播间弹幕的模拟器。覆盖全屏，不影响其他操作，支持自定义颜色、透明度、搜索关键词等。</p>
+        
+        <div class="download-box">
+            <h2>📦 直接下载</h2>
+            <p>包含全部源代码、配置文件和说明文档。解压后即可使用。</p>
+            <a href="../6657-danmu-box-github.zip" class="btn" download="6657-danmu-box.zip">下载 ZIP 包 (约 40KB)</a>
+            <p><small>如果浏览器没有自动下载，请右键链接另存为。</small></p>
+        </div>
+        
+        <h2>✨ 功能特色</h2>
+        <div class="features">
+            <div class="feature">
+                <strong>🖥️ 桌面覆盖</strong>
+                <p>弹幕在全屏透明窗口显示，覆盖桌面、视频、游戏，不影响操作。</p>
+            </div>
+            <div class="feature">
+                <strong>🎨 自定义样式</strong>
+                <p>调节弹幕颜色比例、透明度、轨道数量，打造个性化弹幕流。</p>
+            </div>
+            <div class="feature">
+                <strong>⚡ 异步拉取</strong>
+                <p>使用 Qt 异步网络请求，避免卡顿，流畅滚动。</p>
+            </div>
+            <div class="feature">
+                <strong>🔍 搜索模式</strong>
+                <p>输入关键词，只投射相关弹幕，并支持循环播放。</p>
+            </div>
+        </div>
+        
+        <h2>🚀 快速开始</h2>
+        <ol>
+            <li>下载上方 ZIP 包并解压到任意文件夹。</li>
+            <li>确保已安装 <strong>Python 3.8+</strong>。</li>
+            <li>安装依赖：<code>pip install -r requirements.txt</code></li>
+            <li>运行主程序：<code>python danmu_box.py</code></li>
+            <li>点击“开始投射”即可在桌面看到弹幕。</li>
+        </ol>
+        
+        <h2>📁 项目文件说明</h2>
+        <ul>
+            <li><code>danmu_box.py</code> – 主程序（控制窗口 + 弹幕引擎）</li>
+            <li><code>overlay.py</code> – 桌面覆盖层渲染</li>
+            <li><code>engine.py</code> – 弹幕动画引擎</li>
+            <li><code>danmu_fetcher.py</code> – 异步网络拉取器</li>
+            <li><code>config.json</code> – 标签映射配置</li>
+            <li><code>requirements.txt</code> – Python 依赖列表</li>
+            <li><code>README.md</code> – 详细使用说明</li>
+        </ul>
+        
+        <h2>🔗 其他方式</h2>
+        <p>
+            <a href="README.md" class="btn btn-secondary">查看完整文档</a>
+            <a href="https://github.com" class="btn btn-secondary" target="_blank">上传到 GitHub</a>
+        </p>
+        
+        <footer>
+            <p>本项目采用 MIT 许可证 • 仅供学习交流使用 • 数据来源：6657 弹幕 API</p>
+        </footer>
+    </div>
+</body>
+</html>
